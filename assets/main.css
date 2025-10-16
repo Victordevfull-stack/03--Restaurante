@@ -6,29 +6,29 @@ body{
     background-color: #e15f41;
 }
 
-.nav .nav-link.active{
+#cabecalho .nav .nav-link.active{
     background-color: #fff;
     color: #e15f41;
 }
 
-.nav .nav-link, .navbar-brand, .navbar-brand:hover{
+#cabecalho .nav .nav-link, .navbar-brand, .navbar-brand:hover, .nav-cardapio .nav-link.active:hover{
    color: #fff; 
 }
 
-.navbar-brand{
+#cabecalho .navbar-brand{
     font-family: "BBH Sans Bartle", sans-serif;
     color: #fff;
     margin-bottom: 0;
 }
 
-.navbar-sub{
+#cabecalho .navbar-sub{
     margin-top: 0;
     color: #fff;
     text-align: center;
     font-weight:600;
 }
 
-.navbar-toggler{
+.navbar-toggler, #cardapio{
     background-color: #ffeae6;
 }
 
@@ -42,4 +42,28 @@ body{
 
 #sobre-o-restaurante{
     background-color: #ffeae6;
+}
+
+.nav-cardapio .nav-link.active,#fale-conosco button{
+    background-color: #e15f41;
+    color: #fff;
+}
+
+.nav-cardapio .nav-link:hover{
+    color: #b43b1f;
+}
+
+.social-links li{
+    list-style: none;
+    display: inline;
+}
+
+.social-links a{
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    .carosel-item img{
+        height: 280px;
+    }
 }

@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="./assets/main.css">
 </head>
 <body>
-    <header class="navbar navbar-expand-lg sticky-top p-4 cabecalho">
+    <header class="navbar navbar-expand-lg sticky-top p-4" id="cabecalho">
         <div class="container">
             <div class="logo">
                 <h1 class="navbar-brand  m-0">Patinho</h1>
@@ -36,13 +36,13 @@
                         </a>
                     </li>
                     <li class="nav-item fw-bold">
-                        <a class="nav-link" href="#">
+                        <a class="nav-link" href="#cardapio">
                             <i class="bi bi-card-text me-1"></i>
                             Nosso Cardápio
                         </a>
                     </li>
                     <li class="nav-item fw-bold">
-                        <a class="nav-link" href="#">
+                        <a class="nav-link" href="#fale-conosco">
                             <i class="bi bi-chat-left-text me-1"></i>
                             Fale conosco
                         </a>
@@ -51,7 +51,7 @@
             </nav>
         </div>
     </header>
-    <div body data-bs-spy="scroll" data-bs-offset="100" tabindex="0" data-bs-target="cabecalho">
+    <div body data-bs-spy="scroll" data-bs-offset="100" tabindex="0" data-bs-target="cabecalho" data-bs-smooth-scroll="true">
         <section id="sobre-o-restaurante">
         <div class="carousel slide" data-bs-ride="carousel" id="carousel">
             <div class="carousel-inner">
@@ -83,7 +83,7 @@
                     <div class="col-md-5">
                         <img src="./assets/images/restaurante.jpg" class="d-block w-100 rounded" alt="Foto do espaço interno do restaurante">
                     </div>
-                    <div class="col-md-7">
+                    <div class="col-md-7 mt-3 mt-md-0">
                         <h2 class="section-title">Sobre <span>o Restaurante</span></h2>
                         <p>
                             Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, consequuntur unde quas facilis dolor vel, voluptatem iste, doloremque quia obcaecati error recusandae explicabo molestias. Ducimus vitae ratione qui fugit velit?
@@ -137,6 +137,178 @@
                         <p>
                             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Labore vel dolorem illo dolores in ea excepturi, voluptatem distinctio autem iure eligendi! Tenetur, libero cum! Aperiam, quos. Commodi culpa ullam laudantium!
                         </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="cardapio" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center mb-5">Nosso <span>cardápio</span></h2>
+                </div>
+                <div class="row">
+                    <aside class="col-md-2">
+                        <nav class="nav nav-pills flex-columns d-block w-100 nav-cardapio">
+                            <button data-bs-toggle="tab" data-bs-target="#bebidas-nao-alcoolicas" type="button" class="fw-bold text-start nav-link text-colored active">Bebidas não alcoólicas</button>
+                            <button data-bs-toggle="tab" data-bs-target="#bebidas-alcoolicas" type="button" class="fw-bold text-start nav-link text-colored ">Bebidas alcoólicas</button>
+                            <button data-bs-toggle="tab" data-bs-target="#Entradas" type="button" class="fw-bold text-start nav-link text-colored ">Entradas</button>
+                            <button data-bs-toggle="tab" data-bs-target="#Pratos-principais" type="button" class="fw-bold text-start nav-link text-colored ">Pratos principais</button>
+                            <button data-bs-toggle="tab" data-bs-target="#Sobremesas" type="button" class="fw-bold text-start nav-link text-colored ">Sobremesas</button>
+                        </nav>
+                    </aside>
+                    <div class="col-md-10">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="bebidas-nao-alcoolicas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/bebidas/coca-cola.jpg" alt="Refrigerante Coca-cola"/>
+                                        <h5 class="text-colored fw-bold mt-2">Coca-Cola Lata</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/bebidas/suco.jpg" alt="Suco"/>
+                                        <h5 class="text-colored fw-bold mt-2">Suco de laranja</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/bebidas/fanta.jpg" alt="Refrigerante Fanta"/>
+                                        <h5 class="text-colored fw-bold mt-2">Fanta Laranja</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/bebidas/coca-600.jpg" alt="Coca-Cola 600ml"/>
+                                        <h5 class="text-colored fw-bold mt-2">Coca-Cola 600ml</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="bebidas-alcoolicas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/bebidas/cerveja.jpg" alt="Cerveja"/>
+                                        <h5 class="text-colored fw-bold mt-2">Cerveja</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/bebidas/vinho.jpg" alt="Vinho"/>
+                                        <h5 class="text-colored fw-bold mt-2">Vinho</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="Entradas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/entradas/entrada.jpg" alt="Entrada"/>
+                                        <h5 class="text-colored fw-bold mt-2">Entrada</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="Pratos-principais">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 mt-4" src="/assets/images/cardapio/pratos/pizza.jpg" alt="Pizza"/>
+                                        <h5 class="text-colored fw-bold mt-2">Pizza</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/pratos/salmao.jpg" alt="Salmão"/>
+                                        <h5 class="text-colored fw-bold mt-2">Salmão</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="Sobremesas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/sobremesas/bolo.jpg" alt="Bolo"/>
+                                        <h5 class="text-colored fw-bold mt-2">Bolo</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="/assets/images/cardapio/sobremesas/cupcake.jpg" alt="Cupcake"/>
+                                        <h5 class="text-colored fw-bold mt-2">Cupcake</h5>
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="fale-conosco" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center mb-5">Fale <span>conosco</span></h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-7 mb-5">
+                        <form>
+                            <div class="mb-3">
+                                <label for="nome" class="form-label fw-bold text-colored" required>Seu nome</label>
+                                <input type="text" id="nome" class="form-control"/>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-bold text-colored" required>Seu Email</label>
+                                <input type="email" id="email" class="form-control"/>
+                            </div>
+                            <div class="mb-3">
+                                <label for="telefone" class="form-label fw-bold text-colored" >Seu telefone9opcional</label>
+                                <input type="tel" id="telefone" class="form-control"/>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label fw-bold text-colored"required >Sua mensagem</label>
+                                <textarea class="form-control" id="mensagem"></textarea>
+                            </div>
+                            <button type="submit" class="btn fw-bold">Enviar</button>
+                        </form>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="row">
+                            <h3 class="section-title fs-4 text-colored">
+                                <i class="bi bi-hand-thumbs-up-fill"></i>
+                                Redes sociais
+                            </h3>
+                            <ul class="social-links">
+                                <li class="fs-5">
+                                    <a href="#">
+                                        <i class="bi text-colored bi-facebook"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5">
+                                    <a href="#">
+                                        <i class="bi text-colored bi-instagram ms-1 me-1"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5">
+                                    <a href="#">
+                                        <i class="bi text-colored bi-whatsapp"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="row mt-4">
+                            <h3 class="section-title fs-4 text-colored">
+                                <i class="bi bi-cursor-fill"></i>
+                                Endereço
+                            </h3>
+                            <p>
+                                Rua Teste Exemplo nº 123, Bairro Bootstrap - São Paulo - SP
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
